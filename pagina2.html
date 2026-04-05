@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Oferta Especial — Laboratório de Influencers IA</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#000;color:#fff;font-family:'Inter',sans-serif;min-height:100vh;overflow-x:hidden}
+
+/* TOP BAR */
+#topbar{
+  background:#c00;
+  display:flex;align-items:center;justify-content:center;
+  padding:9px 14px;position:sticky;top:0;z-index:200;gap:10px;
+}
+.tb-inner{display:flex;align-items:center;gap:8px}
+.tb-inner svg{flex-shrink:0;width:15px;height:15px}
+.tb-label{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;color:#fff;white-space:nowrap}
+#toptimer{
+  background:rgba(0,0,0,.45);border-radius:6px;
+  padding:5px 10px;font-family:'Montserrat',sans-serif;
+  font-weight:900;font-size:14px;letter-spacing:2px;
+  color:#fff;min-width:58px;text-align:center;
+}
+
+/* MAIN */
+.wrap{display:flex;flex-direction:column;align-items:center;padding:22px 16px 48px;gap:16px}
+
+/* BADGE */
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid #FF6000;border-radius:30px;padding:6px 14px;
+  font-family:'Montserrat',sans-serif;font-weight:800;
+  font-size:10px;color:#FF6000;text-transform:uppercase;letter-spacing:1.5px;
+}
+.badge .dot{width:6px;height:6px;border-radius:50%;background:#FF6000;animation:pulse 1.2s infinite;flex-shrink:0}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.6)}}
+
+/* HEADLINE */
+.hl{text-align:center;max-width:400px;width:100%}
+.hl .h-main{
+  display:block;
+  font-family:'Montserrat',sans-serif;font-weight:900;
+  font-size:26px;line-height:1.2;color:#fff;letter-spacing:-.2px;
+  margin-bottom:10px;
+}
+.hl .h-price{
+  display:block;
+  font-family:'Montserrat',sans-serif;font-weight:900;
+  font-size:22px;color:#FF6000;letter-spacing:-.2px;
+}
+.hl .sub{margin-top:10px;font-size:12px;color:#555;line-height:1.5}
+
+/* VIDEO */
+.vwrap{width:100%;max-width:420px}
+
+/* TIMER */
+.tblock{
+  text-align:center;background:#080808;border:1px solid #181818;
+  border-radius:12px;padding:16px;width:100%;max-width:420px;
+}
+.tlabel{font-size:10px;color:#555;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:6px}
+#countdown{font-family:'Montserrat',sans-serif;font-weight:900;font-size:44px;color:#c00;letter-spacing:4px;line-height:1}
+#countdown.exp{font-size:14px;color:#333;letter-spacing:.5px}
+
+/* PRICE CARD */
+.pcard{
+  background:#080808;border:1px solid #1c1c1c;
+  border-radius:12px;padding:20px 16px;
+  text-align:center;width:100%;max-width:420px;
+  position:relative;overflow:hidden;
+}
+.pcard::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#FF6000,#ff9500,#FF6000)}
+.save-tag{display:inline-block;background:#FF6000;color:#fff;font-family:'Montserrat',sans-serif;font-weight:800;font-size:11px;padding:4px 12px;border-radius:20px;margin-bottom:12px}
+.price-old{color:#333;font-size:14px;text-decoration:line-through;margin-bottom:4px}
+.price-main{font-family:'Montserrat',sans-serif;font-weight:900;font-size:54px;line-height:1;color:#FF6000}
+.price-main sup{font-size:18px;vertical-align:super;color:#FF6000}
+.price-label{color:#555;font-size:11px;margin-top:4px}
+.price-div{border:none;border-top:1px solid #181818;margin:14px 0}
+.installment{color:#777;font-size:12px}
+.installment strong{color:#ccc;font-family:'Montserrat',sans-serif}
+
+/* CTA */
+.cta-wrap{width:100%;max-width:420px}
+.cta{
+  display:block;width:100%;
+  background:linear-gradient(135deg,#FF6000,#ff8800);
+  color:#fff;font-family:'Montserrat',sans-serif;font-weight:800;
+  font-size:15px;padding:17px;border-radius:10px;border:none;
+  cursor:pointer;text-decoration:none;text-align:center;
+  text-transform:uppercase;letter-spacing:.8px;
+  transition:opacity .15s;box-shadow:0 4px 22px rgba(255,96,0,.28);
+}
+.cta:active{opacity:.82}
+.cta.disabled{background:#151515;color:#2a2a2a;cursor:not-allowed;box-shadow:none;pointer-events:none}
+
+/* GUARANTEE */
+.guar{
+  width:100%;max-width:420px;display:flex;align-items:flex-start;gap:12px;
+  background:#060606;border:1px solid #141414;border-radius:10px;padding:14px;
+}
+.guar svg{flex-shrink:0;margin-top:2px}
+.guar-text{font-size:12px;color:#666;line-height:1.5}
+.guar-text strong{color:#aaa;font-family:'Montserrat',sans-serif;font-size:12px;display:block;margin-bottom:2px}
+</style>
+</head>
+<body>
+
+<div id="topbar">
+  <div class="tb-inner">
+    <svg viewBox="0 0 24 24" fill="none">
+      <path d="M12 2L2 19h20L12 2z" fill="#FFD600" opacity=".95"/>
+      <path d="M12 9v5M12 16v1" stroke="#000" stroke-width="2.2" stroke-linecap="round"/>
+    </svg>
+    <span class="tb-label">Desconto expira em</span>
+    <div id="toptimer">05:00</div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="badge"><span class="dot"></span>Desconto secreto — só pra você</div>
+
+  <div class="hl">
+    <span class="h-main">Acesso completo ao método que já fez +30 mil alunos a lucrarem com I.A</span>
+    <span class="h-price">Por apenas R$147,00</span>
+    <p class="sub">Essa oferta não aparece em nenhum anúncio — ela some quando o contador zerar.</p>
+  </div>
+
+  <div class="vwrap">
+    <vturb-smartplayer id="vid-69d1b5f632c35a227affba15" style="display:block;margin:0 auto;width:100%;max-width:420px;"></vturb-smartplayer>
+    <script>var s=document.createElement("script");s.src="https://scripts.converteai.net/5d9f8480-70ee-4640-ab7d-afc37958aa16/players/69d1b5f632c35a227affba15/v4/player.js";s.async=!0;document.head.appendChild(s);</script>
+  </div>
+
+  <div class="tblock">
+    <div class="tlabel">Essa oferta some em</div>
+    <div id="countdown">05:00</div>
+  </div>
+
+  <div class="pcard">
+    <div class="save-tag">Você economiza R$50 agora</div>
+    <div class="price-old">De R$197</div>
+    <div class="price-main"><sup>R$</sup>147</div>
+    <div class="price-label">à vista no Pix</div>
+    <hr class="price-div">
+    <div class="installment">ou <strong>12x de R$15,20</strong> no cartão</div>
+  </div>
+
+  <div class="cta-wrap">
+    <a href="SEU_LINK_CHECKOUT_DESCONTO" class="cta" id="main-cta">Garantir acesso com desconto agora</a>
+  </div>
+
+  <div class="guar">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+      <path d="M12 2L3 6v6c0 5.25 3.75 10.15 9 11.35C17.25 22.15 21 17.25 21 12V6L12 2z" fill="#0a1a0a" stroke="#2d6b2d" stroke-width="1.5"/>
+      <path d="M9 12l2 2 4-4" stroke="#4CAF50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="guar-text">
+      <strong>Garantia de 7 dias</strong>
+      Não gostou? Devolvemos 100% do valor. Sem perguntas, sem burocracia.
+    </div>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  var totalSecs=5*60,cEl=document.getElementById('countdown'),tEl=document.getElementById('toptimer'),cta=document.getElementById('main-cta');
+  function fmt(n){return(n<10?'0':'')+n}
+  function tick(){
+    if(totalSecs<=0){cEl.textContent='Oferta expirada';cEl.classList.add('exp');tEl.textContent='00:00';cta.classList.add('disabled');cta.textContent='Oferta encerrada';return}
+    totalSecs--;var str=fmt(Math.floor(totalSecs/60))+':'+fmt(totalSecs%60);cEl.textContent=str;tEl.textContent=str;
+  }
+  setInterval(tick,1000);tick();
+})();
+</script>
+</body>
+</html>
